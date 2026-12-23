@@ -1,0 +1,24 @@
+{
+  "name": "tidelume-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "TideLume UI（潮光 UI）— Fluent-rooted, Gaussian-blur liquid glass components for React and native Android.",
+  "license": "GPL-3.0-or-later",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "tokens:build": "node tokens/build.mjs",
+    "tokens:check": "node tokens/build.mjs --check",
+    "tokens:test": "node --test tokens/tokens.test.mjs",
+    "web:build": "pnpm --filter @tidelume/web build",
+    "web:test": "pnpm --filter @tidelume/web test",
+    "showcase:dev": "pnpm --filter @tidelume/showcase dev",
+    "showcase:build": "pnpm --filter @tidelume/showcase build",
+    "build": "pnpm tokens:build && pnpm web:build && pnpm showcase:build",
+    "test": "pnpm tokens:test && pnpm web:test && pnpm --filter @tidelume/showcase test",
+    "typecheck": "pnpm -r --filter './packages/**' --filter './apps/**' typecheck"
+  }
+}

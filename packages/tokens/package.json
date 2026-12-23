@@ -1,0 +1,20 @@
+{
+  "name": "@tidelume/tokens",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "TideLume UI DTCG tokens, generated CSS variables and resolved token manifest.",
+  "license": "GPL-3.0-or-later",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": "./dist/tokens.json",
+    "./tokens.json": "./dist/tokens.json",
+    "./tokens.css": "./dist/tokens.css",
+    "./manifest.json": "./dist/manifest.json"
+  },
+  "scripts": {
+    "build": "node ../../tokens/build.mjs",
+    "typecheck": "node ../../tokens/build.mjs --check"
+  }
+}

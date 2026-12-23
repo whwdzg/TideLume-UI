@@ -1,0 +1,332 @@
+{
+  "$description": "TideLume UI shared component contract tokens. Aliases keep both platforms on one source of truth.",
+  "component": {
+    "button": {
+      "height": {
+        "xs": {
+          "$value": "{size.control.xs}"
+        },
+        "sm": {
+          "$value": "{size.control.sm}"
+        },
+        "md": {
+          "$value": "{size.control.md}"
+        },
+        "lg": {
+          "$value": "{size.control.lg}"
+        }
+      },
+      "padding-x": {
+        "xs": {
+          "$value": "{space.2}"
+        },
+        "sm": {
+          "$value": "{space.3}"
+        },
+        "md": {
+          "$value": "{space.4}"
+        },
+        "lg": {
+          "$value": "{space.5}"
+        }
+      },
+      "gap": {
+        "xs": {
+          "$value": "{space.1}"
+        },
+        "sm": {
+          "$value": "{space.1-5}"
+        },
+        "md": {
+          "$value": "{space.2}"
+        },
+        "lg": {
+          "$value": "{space.2-5}"
+        }
+      },
+      "icon-size": {
+        "sm": {
+          "$value": "{size.icon.sm}"
+        },
+        "md": {
+          "$value": "{size.icon.md}"
+        },
+        "lg": {
+          "$value": "{size.icon.lg}"
+        }
+      },
+      "radius": {
+        "$value": "{radius.full}"
+      }
+    },
+    "icon-button": {
+      "size": {
+        "xs": {
+          "$value": "{size.control.xs}"
+        },
+        "sm": {
+          "$value": "{size.control.sm}"
+        },
+        "md": {
+          "$value": "{size.control.md}"
+        },
+        "lg": {
+          "$value": "{size.control.lg}"
+        }
+      },
+      "radius": {
+        "xs": {
+          "$value": "{radius.lg}"
+        },
+        "sm": {
+          "$value": "{radius.lg}"
+        },
+        "md": {
+          "$value": "{radius.xl}"
+        },
+        "lg": {
+          "$value": "{radius.xl}"
+        }
+      }
+    },
+    "floating-bar": {
+      "padding": {
+        "$value": "{space.2}"
+      },
+      "gap": {
+        "$value": "{space.1}"
+      },
+      "radius": {
+        "$value": "{radius.2xl}"
+      }
+    },
+    "segmented": {
+      "height": {
+        "sm": {
+          "$value": "{size.control.sm}"
+        },
+        "md": {
+          "$value": "{size.control.md}"
+        }
+      },
+      "padding": {
+        "$value": "{space.1}"
+      },
+      "gap": {
+        "$value": "{space.1}"
+      },
+      "radius": {
+        "$value": "{radius.xl}"
+      }
+    },
+    "field": {
+      "height": {
+        "sm": {
+          "$value": "{size.control.sm}"
+        },
+        "md": {
+          "$value": "{size.control.md}"
+        }
+      },
+      "padding-x": {
+        "$value": "{space.3}"
+      },
+      "radius": {
+        "$value": "{radius.lg}"
+      }
+    },
+    "slider": {
+      "height": {
+        "sm": {
+          "$value": "20px",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "24px",
+          "$type": "dimension"
+        }
+      },
+      "track-height": {
+        "sm": {
+          "$value": "4px",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "6px",
+          "$type": "dimension"
+        }
+      },
+      "thumb-size": {
+        "sm": {
+          "$value": "16px",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "18px",
+          "$type": "dimension"
+        }
+      }
+    },
+    "dialog": {
+      "radius": {
+        "$value": "{radius.3xl}"
+      },
+      "padding": {
+        "$value": "{space.6}"
+      },
+      "gap": {
+        "$value": "{space.4}"
+      }
+    },
+    "drawer": {
+      "radius": {
+        "$value": "{radius.3xl}"
+      },
+      "padding": {
+        "$value": "{space.6}"
+      }
+    },
+    "popover": {
+      "radius": {
+        "$value": "{radius.2xl}"
+      },
+      "padding": {
+        "$value": "{space.4}"
+      }
+    },
+    "tooltip": {
+      "radius": {
+        "$value": "{radius.lg}"
+      },
+      "padding-x": {
+        "$value": "{space.2-5}"
+      },
+      "padding-y": {
+        "$value": "{space.1-5}"
+      }
+    },
+    "toast": {
+      "radius": {
+        "$value": "{radius.xl}"
+      },
+      "padding": {
+        "$value": "{space.3-5}"
+      }
+    },
+    "card": {
+      "radius": {
+        "$value": "{radius.2xl}"
+      },
+      "padding": {
+        "$value": "{space.5}"
+      }
+    },
+    "badge": {
+      "height": {
+        "sm": {
+          "$value": "20px",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "24px",
+          "$type": "dimension"
+        }
+      },
+      "padding-x": {
+        "sm": {
+          "$value": "{space.2}"
+        },
+        "md": {
+          "$value": "{space.2-5}"
+        }
+      }
+    },
+    "chip": {
+      "height": {
+        "sm": {
+          "$value": "28px",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "32px",
+          "$type": "dimension"
+        }
+      },
+      "padding-x": {
+        "$value": "{space.3}"
+      }
+    },
+    "switch": {
+      "width": {
+        "$value": "44px",
+        "$type": "dimension"
+      },
+      "height": {
+        "$value": "26px",
+        "$type": "dimension"
+      },
+      "thumb": {
+        "$value": "20px",
+        "$type": "dimension"
+      }
+    },
+    "checkbox": {
+      "size": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "radius": {
+        "$value": "{radius.xs}"
+      }
+    },
+    "avatar": {
+      "size": {
+        "sm": {
+          "$value": "{size.avatar.sm}"
+        },
+        "md": {
+          "$value": "{size.avatar.md}"
+        },
+        "lg": {
+          "$value": "{size.avatar.lg}"
+        }
+      }
+    },
+    "navigation-bar": {
+      "padding": {
+        "$value": "{space.2}"
+      },
+      "gap": {
+        "$value": "{space.1}"
+      },
+      "radius": {
+        "$value": "{radius.3xl}"
+      }
+    },
+    "playback-bar": {
+      "padding": {
+        "$value": "{space.3}"
+      },
+      "gap": {
+        "$value": "{space.4}"
+      },
+      "radius": {
+        "$value": "{radius.3xl}"
+      }
+    },
+    "select": {
+      "height": {
+        "$value": "{size.control.md}"
+      },
+      "radius": {
+        "$value": "{radius.lg}"
+      }
+    },
+    "number-field": {
+      "width": {
+        "$value": "104px",
+        "$type": "dimension"
+      }
+    }
+  }
+}

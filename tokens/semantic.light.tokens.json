@@ -1,0 +1,358 @@
+{
+  "$description": "TideLume UI light semantics and shadow recipes. Resolve against base.tokens.json.",
+  "color": {
+    "bg": {
+      "canvas": {
+        "$value": "{color.neutral.50}",
+        "$type": "color"
+      },
+      "subtle": {
+        "$value": "{color.neutral.100}",
+        "$type": "color"
+      },
+      "deep": {
+        "$value": "{color.neutral.200}",
+        "$type": "color"
+      },
+      "inverse": {
+        "$value": "{color.neutral.950}",
+        "$type": "color"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "sunken": {
+        "$type": "color",
+        "$value": "#EAF2F6"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "#0C23310F"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "#0C23311A"
+      },
+      "inverse": {
+        "$value": "{color.neutral.950}",
+        "$type": "color"
+      },
+      "inverse-text": {
+        "$value": "{color.white}",
+        "$type": "color"
+      },
+      "media": {
+        "$value": "{color.neutral.1000}",
+        "$type": "color"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#091B26"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#36505F"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#577182"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#879CAA"
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$type": "color"
+      },
+      "inverse-secondary": {
+        "$type": "color",
+        "$value": "#C6D8E3"
+      },
+      "on-accent": {
+        "$value": "{color.white}",
+        "$type": "color"
+      },
+      "on-lume": {
+        "$value": "{color.neutral.950}",
+        "$type": "color"
+      },
+      "link": {
+        "$value": "{color.tide.700}",
+        "$type": "color"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "#0F324417"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "#0F324429"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#0F32444D"
+      },
+      "focus": {
+        "$value": "{color.tide.600}",
+        "$type": "color"
+      }
+    },
+    "accent": {
+      "default": {
+        "$value": "{color.tide.700}",
+        "$type": "color"
+      },
+      "hover": {
+        "$value": "{color.tide.800}",
+        "$type": "color"
+      },
+      "pressed": {
+        "$value": "{color.tide.900}",
+        "$type": "color"
+      },
+      "soft": {
+        "$value": "{color.tide.100}",
+        "$type": "color"
+      },
+      "soft-strong": {
+        "$value": "{color.tide.200}",
+        "$type": "color"
+      },
+      "subtle-text": {
+        "$value": "{color.tide.800}",
+        "$type": "color"
+      },
+      "on-accent": {
+        "$value": "{color.white}",
+        "$type": "color"
+      },
+      "lume": {
+        "$value": "{color.lume.300}",
+        "$type": "color"
+      },
+      "lume-strong": {
+        "$value": "{color.lume.500}",
+        "$type": "color"
+      },
+      "lume-on": {
+        "$value": "{color.neutral.950}",
+        "$type": "color"
+      },
+      "focus-ring": {
+        "$value": "{color.tide.500}",
+        "$type": "color"
+      },
+      "focus-halo": {
+        "$type": "color",
+        "$value": "#31C1CD52"
+      }
+    },
+    "action": {
+      "accent": {
+        "$type": "color",
+        "bg": {
+          "$type": "color",
+          "$value": "#0D6776E0"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#125360EB"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#14454FF2"
+        },
+        "fg": {
+          "$value": "{color.white}",
+          "$type": "color"
+        }
+      },
+      "lume": {
+        "$type": "color",
+        "bg": {
+          "$type": "color",
+          "$value": "#FFCB4DE0"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#FFE08AEB"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#FFB02EF0"
+        },
+        "fg": {
+          "$value": "{color.neutral.950}",
+          "$type": "color"
+        }
+      },
+      "danger": {
+        "$type": "color",
+        "bg": {
+          "$type": "color",
+          "$value": "#C92F35E0"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#A8242DEB"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "#8A2029F2"
+        },
+        "fg": {
+          "$value": "{color.white}",
+          "$type": "color"
+        }
+      }
+    },
+    "status": {
+      "success": {
+        "$value": "{color.green.600}",
+        "$type": "color"
+      },
+      "success-soft": {
+        "$value": "{color.green.100}",
+        "$type": "color"
+      },
+      "success-text": {
+        "$value": "{color.green.800}",
+        "$type": "color"
+      },
+      "warning": {
+        "$value": "{color.lume.700}",
+        "$type": "color"
+      },
+      "warning-soft": {
+        "$value": "{color.lume.100}",
+        "$type": "color"
+      },
+      "warning-text": {
+        "$value": "{color.lume.800}",
+        "$type": "color"
+      },
+      "danger": {
+        "$value": "{color.red.600}",
+        "$type": "color"
+      },
+      "danger-soft": {
+        "$value": "{color.red.100}",
+        "$type": "color"
+      },
+      "danger-text": {
+        "$value": "{color.red.800}",
+        "$type": "color"
+      },
+      "info": {
+        "$value": "{color.tide.700}",
+        "$type": "color"
+      },
+      "info-soft": {
+        "$value": "{color.tide.100}",
+        "$type": "color"
+      },
+      "info-text": {
+        "$value": "{color.tide.800}",
+        "$type": "color"
+      }
+    },
+    "glass": {
+      "fill": {
+        "$type": "color",
+        "$value": "#F4FAFDD4"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#F8FCFFEB"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "#F1F9FDB8"
+      },
+      "fallback": {
+        "$type": "color",
+        "$value": "#EDF6FA"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#FFFFFFE6"
+      },
+      "stroke": {
+        "$type": "color",
+        "$value": "#1844571F"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "#FFFFFFF2"
+      },
+      "sheen": {
+        "$type": "color",
+        "$value": "#A6EAF04D"
+      },
+      "sheen-warm": {
+        "$type": "color",
+        "$value": "#FFE08A38"
+      }
+    },
+    "overlay": {
+      "scrim": {
+        "$type": "color",
+        "$value": "#071B2673"
+      }
+    },
+    "avatar": {
+      "bg": {
+        "$value": "{color.tide.100}",
+        "$type": "color"
+      },
+      "fg": {
+        "$value": "{color.tide.800}",
+        "$type": "color"
+      }
+    },
+    "selection": {
+      "bg": {
+        "$value": "{color.tide.200}",
+        "$type": "color"
+      },
+      "fg": {
+        "$value": "{color.neutral.950}",
+        "$type": "color"
+      }
+    }
+  },
+  "shadow": {
+    "glass": {
+      "$type": "shadow",
+      "$value": "0 28px 56px -20px rgba(7, 35, 51, 0.36), 0 8px 18px -8px rgba(7, 35, 51, 0.18)"
+    },
+    "control": {
+      "$type": "shadow",
+      "$value": "0 10px 24px -12px rgba(7, 35, 51, 0.42), 0 2px 5px -1px rgba(7, 35, 51, 0.12)"
+    },
+    "card": {
+      "$type": "shadow",
+      "$value": "0 16px 36px -24px rgba(7, 35, 51, 0.32), 0 2px 6px rgba(7, 35, 51, 0.05)"
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$value": "0 40px 96px -28px rgba(5, 27, 40, 0.52), 0 12px 28px -14px rgba(5, 27, 40, 0.24)"
+    },
+    "glow": {
+      "$type": "shadow",
+      "$value": "0 0 0 4px rgba(49, 193, 205, 0.22), 0 10px 30px -10px rgba(13, 103, 118, 0.48)"
+    }
+  }
+}
