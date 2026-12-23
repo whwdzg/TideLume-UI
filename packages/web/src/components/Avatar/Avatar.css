@@ -1,0 +1,56 @@
+.tl-avatar {
+  --tl-avatar-size: var(--tl-component-avatar-size-md);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--tl-avatar-size);
+  height: var(--tl-avatar-size);
+  border: 1px solid var(--tl-color-border-subtle);
+  background: linear-gradient(145deg, var(--tl-color-avatar-bg), color-mix(in srgb, var(--tl-color-avatar-bg) 55%, var(--tl-color-surface-default)));
+  color: var(--tl-color-avatar-fg);
+  font-family: var(--tl-font-family-sans);
+  font-size: calc(var(--tl-avatar-size) * 0.36);
+  font-weight: var(--tl-font-weight-semibold);
+  line-height: 1;
+  overflow: visible;
+}
+.tl-avatar--circle { border-radius: 50%; }
+.tl-avatar--rounded { border-radius: 30%; }
+.tl-avatar--xs { --tl-avatar-size: var(--tl-size-avatar-xs); }
+.tl-avatar--sm { --tl-avatar-size: var(--tl-size-avatar-sm); }
+.tl-avatar--md { --tl-avatar-size: var(--tl-size-avatar-md); }
+.tl-avatar--lg { --tl-avatar-size: var(--tl-size-avatar-lg); }
+.tl-avatar--xl { --tl-avatar-size: var(--tl-size-avatar-xl); }
+.tl-avatar__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+.tl-avatar__fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  overflow: hidden;
+  user-select: none;
+}
+.tl-avatar__status {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: max(8px, calc(var(--tl-avatar-size) * 0.24));
+  height: max(8px, calc(var(--tl-avatar-size) * 0.24));
+  border: 2px solid var(--tl-color-surface-default);
+  border-radius: 50%;
+  background: var(--tl-color-text-tertiary);
+}
+.tl-avatar__status[data-status="online"] { background: var(--tl-color-status-success); }
+.tl-avatar__status[data-status="busy"] { background: var(--tl-color-status-danger); }
+.tl-avatar__status[data-status="away"] { background: var(--tl-color-accent-lume); }
+.tl-avatar__status[data-status="offline"] { background: var(--tl-color-text-tertiary); }

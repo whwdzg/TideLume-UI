@@ -1,0 +1,48 @@
+.tl-checkbox {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--tl-space-2);
+  min-height: 24px;
+  padding: var(--tl-space-1) var(--tl-space-1);
+  margin: calc(var(--tl-space-1) * -1);
+  border: 0;
+  border-radius: var(--tl-radius-lg);
+  background: transparent;
+  color: var(--tl-color-text-primary);
+  font-family: var(--tl-font-family-sans);
+  font-size: var(--tl-font-size-md);
+  line-height: var(--tl-font-leading-normal);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard);
+}
+.tl-checkbox:hover:not(:disabled) { background: var(--tl-color-surface-hover); }
+.tl-checkbox:disabled { cursor: not-allowed; opacity: var(--tl-opacity-disabled); }
+.tl-checkbox__box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--tl-component-checkbox-size);
+  height: var(--tl-component-checkbox-size);
+  margin-top: 2px;
+  border: 1.5px solid var(--tl-color-border-strong);
+  border-radius: var(--tl-component-checkbox-radius);
+  background: var(--tl-color-surface-default);
+  color: var(--tl-color-accent-on-accent);
+  transition:
+    background-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    border-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard);
+}
+.tl-checkbox[aria-checked="true"] .tl-checkbox__box,
+.tl-checkbox[aria-checked="mixed"] .tl-checkbox__box {
+  border-color: var(--tl-color-accent-default);
+  background: var(--tl-color-accent-default);
+  color: var(--tl-color-accent-on-accent);
+}
+.tl-checkbox__copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tl-checkbox__label { font-size: var(--tl-font-size-md); font-weight: var(--tl-font-weight-medium); line-height: 1.45; }
+.tl-checkbox__description { color: var(--tl-color-text-tertiary); font-size: var(--tl-font-size-xs); line-height: var(--tl-font-leading-snug); }
+.tl-checkbox--sm .tl-checkbox__box { width: 16px; height: 16px; }
+.tl-checkbox--sm .tl-checkbox__box > svg { width: 12px; height: 12px; }

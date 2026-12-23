@@ -1,0 +1,26 @@
+.tl-skeleton-stack { display: flex; flex-direction: column; gap: var(--tl-space-2); width: 100%; }
+.tl-skeleton {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  background: color-mix(in srgb, var(--tl-color-text-primary) 8%, var(--tl-color-surface-default));
+  border-radius: var(--tl-radius-sm);
+  vertical-align: middle;
+}
+.tl-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, color-mix(in srgb, var(--tl-color-white) 28%, transparent) 48%, transparent 76%);
+  transform: translateX(-100%);
+  animation: tl-skeleton-sweep 1500ms var(--tl-motion-easing-standard) infinite;
+}
+.tl-skeleton--text { width: 100%; height: 1em; border-radius: var(--tl-radius-xs); }
+.tl-skeleton--rect { width: 100%; height: 88px; border-radius: var(--tl-radius-lg); }
+.tl-skeleton--circle { width: 40px; height: 40px; border-radius: 50%; }
+.tl-skeleton--card { display: block; width: 100%; height: 180px; border-radius: var(--tl-radius-2xl); }
+@keyframes tl-skeleton-sweep { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .tl-skeleton::after { animation: none; display: none; }
+}

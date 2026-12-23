@@ -1,7 +1,7 @@
 {
   "name": "tidelume-ui",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "TideLume UI（潮光 UI）— Fluent-rooted, Gaussian-blur liquid glass components for React and native Android.",
   "license": "GPL-3.0-or-later",

@@ -1,4 +1,4 @@
-// TideLume UI 0.1.0 · generated from tokens/*.tokens.json (DTCG) — do not edit.
+// TideLume UI 0.2.0 · generated from tokens/*.tokens.json (DTCG) — do not edit.
 // Regenerate with: node tokens/build.mjs
 package io.tidelume.ui.tokens
 

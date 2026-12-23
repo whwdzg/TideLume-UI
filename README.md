@@ -19,16 +19,16 @@ Fluent Design 为基底，液态玻璃为浮光。TideLume 是一套面向 **Rea
 | --- | --- |
 | `tokens/` | DTCG 源文件（base / light / dark / components）与编译器 |
 | `packages/tokens` | 生成的 CSS 变量、token 清单，可安装为 `@tidelume/tokens` |
-| `packages/web` | React 19 Web 组件库 `@tidelume/web`（开发中） |
+| `packages/web` | React 19 Web 组件库 `@tidelume/web`，33 个组件/基础件族（另含复合子组件与 hook） |
 | `android/` | 原生 Android 多模块工程：`tidelume` 库 + `example` 应用（开发中） |
-| `apps/showcase` | 可浏览的潮光设计展示与组件实验场（开发中） |
+| `apps/showcase` | 可浏览的潮光设计展示与组件实验场（`pnpm showcase:dev`） |
 | `contracts/` | 跨端组件契约（名称、变体、状态、可访问性、需求应用） |
 | `docs/` | 架构、首批应用审计/覆盖矩阵、迁移与验证记录 |
 
 ## 当前进度
 
 - [x] **v0.1.0** Token 地基、设计语言与校验
-- [ ] **v0.2.0** Web 基础组件与展示站
+- [x] **v0.2.0** Web 独立组件（31 项测试）、展示站（30 个交互演示）、Edge 冒烟测试与截图
 - [ ] **v0.3.x** Web 浮层与可访问性、展示站截图验证
 - [ ] **v0.4.x** 原生 Android Compose 库与示例 APK
 - [ ] **v1.0.0** 三款首批应用需求覆盖核对、发布文档与 WSA 验证

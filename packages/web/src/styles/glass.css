@@ -1,0 +1,66 @@
+/* LightTide material — Gaussian blur as base, thick tinted backing, lens rim. */
+.tl-glass {
+  --tl-glass-tint: var(--tl-color-glass-fill);
+  --tl-glass-solid-tint: var(--tl-color-glass-fallback);
+  --tl-glass-border: var(--tl-color-glass-border);
+  --tl-glass-stroke: var(--tl-color-glass-stroke);
+  --tl-glass-highlight: var(--tl-color-glass-highlight);
+  --tl-glass-shadow: var(--tl-shadow-control);
+  --tl-glass-blur: var(--tl-blur-glass-md);
+  position: relative;
+  background-color: var(--tl-glass-tint);
+  background-image:
+    radial-gradient(125% 150% at 12% -18%, var(--tl-color-glass-sheen) 0%, transparent 50%),
+    radial-gradient(105% 130% at 88% 118%, var(--tl-color-glass-sheen-warm) 0%, transparent 52%),
+    linear-gradient(180deg, color-mix(in srgb, var(--tl-color-white) 18%, transparent), transparent 42%);
+  background-size: 140% 170%, 140% 170%, 100% 100%;
+  background-position: 0% 0%, 100% 100%, 0 0;
+  background-repeat: no-repeat;
+  border: 1px solid var(--tl-glass-border);
+  box-shadow:
+    inset 0 1px 0 0 var(--tl-glass-highlight),
+    inset 0 0 0 1px var(--tl-glass-stroke),
+    var(--tl-glass-shadow);
+  -webkit-backdrop-filter: blur(var(--tl-glass-blur)) saturate(var(--tl-effect-glass-saturation)) brightness(var(--tl-effect-glass-brightness));
+  backdrop-filter: blur(var(--tl-glass-blur)) saturate(var(--tl-effect-glass-saturation)) brightness(var(--tl-effect-glass-brightness));
+  transition:
+    background-position var(--tl-motion-duration-slow) var(--tl-motion-easing-standard),
+    box-shadow var(--tl-motion-duration-normal) var(--tl-motion-easing-standard),
+    background-color var(--tl-motion-duration-normal) var(--tl-motion-easing-standard),
+    border-color var(--tl-motion-duration-normal) var(--tl-motion-easing-standard);
+}
+
+/* Opaque degradation: no backdrop-filter support, reduced transparency, or explicit solid mode. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .tl-glass {
+    background-color: var(--tl-glass-solid-tint) !important;
+    background-image: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .tl-glass {
+    background-color: var(--tl-glass-solid-tint) !important;
+    background-image: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+[data-tl-glass="solid"] .tl-glass {
+  background-color: var(--tl-glass-solid-tint) !important;
+  background-image: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+@media (forced-colors: active) {
+  .tl-glass {
+    background: Canvas !important;
+    background-image: none !important;
+    color: CanvasText !important;
+    border-color: ButtonText !important;
+  }
+}

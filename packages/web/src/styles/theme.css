@@ -1,0 +1,131 @@
+/* Theme scope + resets. Tokens themselves are generated in @tidelume/tokens. */
+.tl-root,
+.tl-portal {
+  font-family: var(--tl-font-family-sans);
+  font-size: var(--tl-font-size-md);
+  line-height: var(--tl-font-leading-normal);
+  color: var(--tl-color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.tl-root {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--tl-color-bg-canvas);
+}
+
+.tl-root *,
+.tl-root *::before,
+.tl-root *::after,
+.tl-portal *,
+.tl-portal *::before,
+.tl-portal *::after {
+  box-sizing: border-box;
+}
+
+.tl-root button,
+.tl-root input,
+.tl-root textarea,
+.tl-root select,
+.tl-portal button,
+.tl-portal input,
+.tl-portal textarea,
+.tl-portal select {
+  font: inherit;
+  color: inherit;
+}
+
+.tl-root button,
+.tl-portal button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tl-root ::selection {
+  background-color: var(--tl-color-selection-bg);
+  color: var(--tl-color-selection-fg);
+}
+
+.tl-visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@keyframes tl-spin { to { transform: rotate(360deg); } }
+@keyframes tl-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tl-popover-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes tl-sheet-in { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+
+.tl-focus-ring:focus-visible,
+.tl-root :where(button, a, input, textarea, select, [tabindex]):focus-visible,
+.tl-portal :where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: var(--tl-focus-width) solid var(--tl-color-accent-focus-ring);
+  outline-offset: var(--tl-focus-offset);
+}
+
+.tl-root :where(button, a, input, textarea, select, [tabindex]):focus:not(:focus-visible),
+.tl-portal :where(button, a, input, textarea, select, [tabindex]):focus:not(:focus-visible) {
+  outline: none;
+}
+
+.tl-root[data-tl-motion="reduced"] *,
+.tl-root[data-tl-motion="reduced"] *::before,
+.tl-root[data-tl-motion="reduced"] *::after,
+.tl-portal[data-tl-motion="reduced"] *,
+.tl-portal[data-tl-motion="reduced"] *::before,
+.tl-portal[data-tl-motion="reduced"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-root *,
+  .tl-root *::before,
+  .tl-root *::after,
+  .tl-portal *,
+  .tl-portal *::before,
+  .tl-portal *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .tl-glass {
+    border-width: 2px !important;
+    border-color: var(--tl-color-text-primary) !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .tl-glass {
+    forced-color-adjust: none;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: Canvas !important;
+    color: CanvasText !important;
+    border: 2px solid ButtonText !important;
+    box-shadow: none !important;
+  }
+  .tl-root :where(button, a, input, textarea, select, [tabindex]):focus-visible,
+  .tl-portal :where(button, a, input, textarea, select, [tabindex]):focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px !important;
+  }
+}

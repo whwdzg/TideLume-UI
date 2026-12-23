@@ -1,0 +1,103 @@
+.tl-slider {
+  --tl-slider-accent: var(--tl-color-accent-default);
+  --tl-slider-thumb: var(--tl-component-slider-thumb-size-md);
+  --tl-slider-track: var(--tl-component-slider-track-height-md);
+  --tl-slider-height: var(--tl-component-slider-height-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tl-space-1);
+  width: 100%;
+  min-width: 0;
+  color: var(--tl-color-text-primary);
+  font-family: var(--tl-font-family-sans);
+}
+.tl-slider--sm {
+  --tl-slider-thumb: var(--tl-component-slider-thumb-size-sm);
+  --tl-slider-track: var(--tl-component-slider-track-height-sm);
+  --tl-slider-height: var(--tl-component-slider-height-sm);
+}
+.tl-slider--lume { --tl-slider-accent: var(--tl-color-accent-lume-strong); }
+.tl-slider__header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--tl-space-3); }
+.tl-slider__header--value-only { justify-content: flex-end; }
+.tl-slider__label { color: var(--tl-color-text-secondary); font-size: var(--tl-font-size-sm); font-weight: var(--tl-font-weight-medium); line-height: var(--tl-font-leading-snug); }
+.tl-slider__value { color: var(--tl-color-text-secondary); font-size: var(--tl-font-size-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tl-slider__track-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--tl-space-2);
+  min-height: var(--tl-slider-height);
+}
+.tl-slider__rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: var(--tl-slider-track);
+  overflow: hidden;
+  border: 1px solid var(--tl-color-border-subtle);
+  border-radius: var(--tl-radius-full);
+  background: var(--tl-color-surface-sunken);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.tl-slider__buffer,
+.tl-slider__fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: inherit;
+}
+.tl-slider__buffer { width: var(--tl-slider-buffered); background: color-mix(in srgb, var(--tl-slider-accent) 28%, transparent); }
+.tl-slider__fill { width: var(--tl-slider-progress); background: linear-gradient(90deg, color-mix(in srgb, var(--tl-slider-accent) 82%, var(--tl-color-white)), var(--tl-slider-accent)); }
+.tl-slider__input {
+  position: relative;
+  z-index: 1;
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  height: var(--tl-slider-height);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.tl-slider__input:disabled { cursor: not-allowed; opacity: var(--tl-opacity-disabled); }
+.tl-slider__input::-webkit-slider-runnable-track { height: var(--tl-slider-height); background: transparent; border-radius: 0; }
+.tl-slider__input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: var(--tl-slider-thumb);
+  height: var(--tl-slider-thumb);
+  margin-top: calc((var(--tl-slider-height) - var(--tl-slider-thumb)) / 2);
+  border: 2px solid var(--tl-slider-accent);
+  border-radius: 50%;
+  background: var(--tl-color-surface-default);
+  box-shadow:
+    0 2px 8px color-mix(in srgb, var(--tl-color-neutral-1000) 25%, transparent),
+    inset 0 1px 0 var(--tl-color-glass-highlight);
+  transition:
+    transform var(--tl-motion-duration-fast) var(--tl-motion-easing-spring),
+    box-shadow var(--tl-motion-duration-fast) var(--tl-motion-easing-standard);
+}
+.tl-slider__input:hover:not(:disabled)::-webkit-slider-thumb { transform: scale(1.12); box-shadow: 0 3px 10px color-mix(in srgb, var(--tl-color-neutral-1000) 30%, transparent), 0 0 0 4px var(--tl-color-accent-focus-halo); }
+.tl-slider__input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--tl-color-accent-focus-halo), 0 2px 8px color-mix(in srgb, var(--tl-color-neutral-1000) 25%, transparent); }
+.tl-slider__input::-moz-range-track { height: var(--tl-slider-height); background: transparent; border: 0; }
+.tl-slider__input::-moz-range-thumb {
+  width: var(--tl-slider-thumb);
+  height: var(--tl-slider-thumb);
+  border: 2px solid var(--tl-slider-accent);
+  border-radius: 50%;
+  background: var(--tl-color-surface-default);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--tl-color-neutral-1000) 25%, transparent);
+}
+.tl-slider__input:focus-visible { outline: none; }
+@media (forced-colors: active) {
+  .tl-slider__input { forced-color-adjust: auto; }
+}

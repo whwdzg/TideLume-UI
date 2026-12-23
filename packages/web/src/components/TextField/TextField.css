@@ -1,0 +1,2 @@
+/* Layout lives in src/styles/fields.css; component-specific affordances belong here. */
+.tl-text-field { width: 100%; }

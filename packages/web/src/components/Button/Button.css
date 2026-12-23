@@ -1,0 +1,147 @@
+.tl-button {
+  --tl-button-height: var(--tl-component-button-height-md);
+  --tl-button-padding: var(--tl-component-button-padding-x-md);
+  --tl-button-gap: var(--tl-component-button-gap-md);
+  --tl-button-icon: var(--tl-component-button-icon-size-md);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--tl-button-gap);
+  height: var(--tl-button-height);
+  max-width: 100%;
+  padding: 0 var(--tl-button-padding);
+  border: 1px solid transparent;
+  border-radius: var(--tl-component-button-radius);
+  background-color: transparent;
+  color: var(--tl-color-text-primary);
+  font-family: var(--tl-font-family-sans);
+  font-size: var(--tl-font-size-md);
+  font-weight: var(--tl-font-weight-semibold);
+  line-height: 1;
+  letter-spacing: var(--tl-font-tracking-snug);
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition:
+    transform var(--tl-motion-duration-instant) var(--tl-motion-easing-standard),
+    background-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    border-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    opacity var(--tl-motion-duration-fast) var(--tl-motion-easing-standard);
+}
+.tl-button--xs {
+  --tl-button-height: var(--tl-component-button-height-xs);
+  --tl-button-padding: var(--tl-component-button-padding-x-xs);
+  --tl-button-gap: var(--tl-component-button-gap-xs);
+  font-size: var(--tl-font-size-xs);
+}
+.tl-button--sm {
+  --tl-button-height: var(--tl-component-button-height-sm);
+  --tl-button-padding: var(--tl-component-button-padding-x-sm);
+  --tl-button-gap: var(--tl-component-button-gap-sm);
+  --tl-button-icon: var(--tl-component-button-icon-size-sm);
+  font-size: var(--tl-font-size-sm);
+}
+.tl-button--md {
+  --tl-button-height: var(--tl-component-button-height-md);
+  --tl-button-padding: var(--tl-component-button-padding-x-md);
+  --tl-button-gap: var(--tl-component-button-gap-md);
+  --tl-button-icon: var(--tl-component-button-icon-size-md);
+}
+.tl-button--lg {
+  --tl-button-height: var(--tl-component-button-height-lg);
+  --tl-button-padding: var(--tl-component-button-padding-x-lg);
+  --tl-button-gap: var(--tl-component-button-gap-lg);
+  --tl-button-icon: var(--tl-component-button-icon-size-lg);
+  font-size: var(--tl-font-size-lg);
+}
+.tl-button--full { width: 100%; }
+.tl-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--tl-button-icon, 18px);
+  height: var(--tl-button-icon, 18px);
+}
+.tl-button--xs .tl-button__icon { width: 14px; height: 14px; }
+.tl-button__icon > svg { width: 100%; height: 100%; }
+.tl-button__label { overflow: hidden; text-overflow: ellipsis; }
+
+/* Liquid glass variants — variant tokens feed the shared .tl-glass base. */
+.tl-button--glass {
+  --tl-glass-tint: var(--tl-color-glass-fill);
+  --tl-glass-solid-tint: var(--tl-color-glass-fallback);
+  --tl-glass-border: var(--tl-color-glass-border);
+  --tl-glass-highlight: var(--tl-color-glass-highlight);
+  --tl-glass-shadow: var(--tl-shadow-control);
+  color: var(--tl-color-text-primary);
+}
+.tl-button--glass:not(:disabled):hover {
+  --tl-glass-tint: var(--tl-color-glass-strong);
+  background-position: 28% 10%, 72% 88%, 0 0;
+}
+.tl-button--glass[aria-pressed="true"] {
+  --tl-glass-tint: var(--tl-color-accent-soft);
+  --tl-glass-solid-tint: var(--tl-color-accent-soft);
+  color: var(--tl-color-accent-subtle-text);
+  border-color: var(--tl-color-accent-soft-strong);
+}
+.tl-button--accent {
+  --tl-glass-tint: var(--tl-color-action-accent-bg);
+  --tl-glass-solid-tint: var(--tl-color-accent-default);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-action-accent-fg) 36%, transparent);
+  --tl-glass-highlight: color-mix(in srgb, var(--tl-color-white) 70%, transparent);
+  --tl-glass-stroke: color-mix(in srgb, var(--tl-color-black) 14%, transparent);
+  color: var(--tl-color-action-accent-fg);
+}
+.tl-button--accent:not(:disabled):hover {
+  --tl-glass-tint: var(--tl-color-action-accent-hover);
+  background-position: 28% 10%, 72% 88%, 0 0;
+}
+.tl-button--accent:not(:disabled):active { --tl-glass-tint: var(--tl-color-action-accent-pressed); }
+.tl-button--lume {
+  --tl-glass-tint: var(--tl-color-action-lume-bg);
+  --tl-glass-solid-tint: var(--tl-color-accent-lume);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-white) 55%, transparent);
+  --tl-glass-highlight: color-mix(in srgb, var(--tl-color-white) 74%, transparent);
+  --tl-glass-stroke: color-mix(in srgb, var(--tl-color-black) 10%, transparent);
+  color: var(--tl-color-action-lume-fg);
+}
+.tl-button--lume:not(:disabled):hover {
+  --tl-glass-tint: var(--tl-color-action-lume-hover);
+  background-position: 28% 10%, 72% 88%, 0 0;
+}
+.tl-button--lume:not(:disabled):active { --tl-glass-tint: var(--tl-color-action-lume-pressed); }
+.tl-button--danger {
+  --tl-glass-tint: var(--tl-color-action-danger-bg);
+  --tl-glass-solid-tint: var(--tl-color-status-danger);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-action-danger-fg) 36%, transparent);
+  --tl-glass-highlight: color-mix(in srgb, var(--tl-color-white) 50%, transparent);
+  color: var(--tl-color-action-danger-fg);
+}
+.tl-button--danger:not(:disabled):hover {
+  --tl-glass-tint: var(--tl-color-action-danger-hover);
+  background-position: 28% 10%, 72% 88%, 0 0;
+}
+.tl-button--danger:not(:disabled):active { --tl-glass-tint: var(--tl-color-action-danger-pressed); }
+
+/* Fluent solid/subtle variants — no blur, used on surfaces and dense chrome. */
+.tl-button--subtle { background-color: transparent; color: var(--tl-color-text-secondary); }
+.tl-button--subtle:not(:disabled):hover { background-color: var(--tl-color-surface-hover); color: var(--tl-color-text-primary); }
+.tl-button--subtle:not(:disabled):active { background-color: var(--tl-color-surface-pressed); }
+.tl-button--subtle[aria-pressed="true"] { background-color: var(--tl-color-accent-soft); color: var(--tl-color-accent-subtle-text); }
+.tl-button--outline { background-color: transparent; border-color: var(--tl-color-border-default); color: var(--tl-color-text-primary); }
+.tl-button--outline:not(:disabled):hover { background-color: var(--tl-color-surface-hover); border-color: var(--tl-color-border-strong); }
+.tl-button--outline:not(:disabled):active { background-color: var(--tl-color-surface-pressed); }
+
+.tl-button:not(:disabled):active { transform: translateY(1px) scale(0.985); }
+.tl-button:disabled { cursor: not-allowed; opacity: var(--tl-opacity-disabled); }
+.tl-button--loading { cursor: progress; }
+.tl-button__spinner { animation: tl-spin var(--tl-motion-duration-slower) linear infinite; }
+
+@keyframes tl-spin { to { transform: rotate(360deg); } }

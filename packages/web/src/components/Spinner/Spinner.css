@@ -1,0 +1,19 @@
+.tl-spinner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  color: currentColor;
+}
+.tl-spinner__ring {
+  width: 20px;
+  height: 20px;
+  border: 2px solid color-mix(in srgb, currentColor 28%, transparent);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: tl-spin calc(var(--tl-motion-duration-slower) + var(--tl-motion-duration-slow)) linear infinite;
+}
+.tl-spinner--xs .tl-spinner__ring { width: 12px; height: 12px; border-width: 1.5px; }
+.tl-spinner--sm .tl-spinner__ring { width: 16px; height: 16px; }
+.tl-spinner--md .tl-spinner__ring { width: 20px; height: 20px; }
+.tl-spinner--lg .tl-spinner__ring { width: 28px; height: 28px; border-width: 2.5px; }

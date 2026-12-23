@@ -1,0 +1,28 @@
+.tl-alert {
+  --tl-alert-accent: var(--tl-color-status-info);
+  --tl-alert-soft: var(--tl-color-status-info-soft);
+  --tl-alert-text: var(--tl-color-status-info-text);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--tl-space-3);
+  width: 100%;
+  padding: var(--tl-space-3) var(--tl-space-4);
+  border: 1px solid color-mix(in srgb, var(--tl-alert-accent) 26%, var(--tl-color-border-subtle));
+  border-left: 3px solid var(--tl-alert-accent);
+  border-radius: var(--tl-radius-lg);
+  background: color-mix(in srgb, var(--tl-alert-soft) 78%, var(--tl-color-surface-default));
+  color: var(--tl-color-text-primary);
+  font-family: var(--tl-font-family-sans);
+  font-size: var(--tl-font-size-sm);
+  line-height: var(--tl-font-leading-normal);
+}
+.tl-alert[data-tone="success"] { --tl-alert-accent: var(--tl-color-status-success); --tl-alert-soft: var(--tl-color-status-success-soft); --tl-alert-text: var(--tl-color-status-success-text); }
+.tl-alert[data-tone="warning"] { --tl-alert-accent: var(--tl-color-status-warning); --tl-alert-soft: var(--tl-color-status-warning-soft); --tl-alert-text: var(--tl-color-status-warning-text); }
+.tl-alert[data-tone="danger"] { --tl-alert-accent: var(--tl-color-status-danger); --tl-alert-soft: var(--tl-color-status-danger-soft); --tl-alert-text: var(--tl-color-status-danger-text); }
+.tl-alert__icon { display: inline-flex; flex: 0 0 auto; margin-top: 2px; color: var(--tl-alert-accent); }
+.tl-alert__copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 auto; }
+.tl-alert__title { color: var(--tl-alert-text); font-size: var(--tl-font-size-sm); font-weight: var(--tl-font-weight-semibold); line-height: var(--tl-font-leading-snug); }
+.tl-alert__description { color: var(--tl-color-text-secondary); font-size: var(--tl-font-size-xs); line-height: var(--tl-font-leading-normal); overflow-wrap: anywhere; }
+.tl-alert__action { flex: 0 0 auto; align-self: center; }
+.tl-alert__dismiss { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 24px; height: 24px; padding: 0; border: 0; border-radius: var(--tl-radius-full); background: transparent; color: var(--tl-color-text-secondary); cursor: pointer; }
+.tl-alert__dismiss:hover { background: var(--tl-color-surface-hover); color: var(--tl-color-text-primary); }

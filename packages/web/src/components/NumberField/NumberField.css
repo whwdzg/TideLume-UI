@@ -1,0 +1,34 @@
+.tl-number-field { width: var(--tl-component-number-field-width); max-width: 100%; }
+.tl-number-field__control { gap: var(--tl-space-1-5); padding-right: var(--tl-space-1-5); }
+.tl-number-field__input {
+  min-width: 40px;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.tl-number-field__suffix { flex: 0 0 auto; color: var(--tl-color-text-tertiary); font-size: var(--tl-font-size-xs); white-space: nowrap; }
+.tl-number-field__steppers {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 2px;
+  margin-left: auto;
+  padding-left: var(--tl-space-1);
+  border-left: 1px solid var(--tl-color-border-subtle);
+}
+.tl-number-field__step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--tl-radius-sm);
+  background: transparent;
+  color: var(--tl-color-text-secondary);
+  cursor: pointer;
+}
+.tl-number-field__step:hover:not(:disabled) { background: var(--tl-color-surface-hover); color: var(--tl-color-text-primary); }
+.tl-number-field__step:active:not(:disabled) { background: var(--tl-color-surface-pressed); }
+.tl-number-field__step:disabled { opacity: 0.32; cursor: not-allowed; }
+.tl-number-field__step > svg { pointer-events: none; }
+.tl-number-field__step:focus-visible { outline-offset: 0; }

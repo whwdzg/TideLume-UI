@@ -1,0 +1,29 @@
+.tl-list { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.tl-list-item {
+  display: flex;
+  align-items: center;
+  gap: var(--tl-space-3);
+  min-height: 48px;
+  padding: var(--tl-space-2) var(--tl-space-2-5);
+  border: 1px solid transparent;
+  border-radius: var(--tl-radius-lg);
+  color: var(--tl-color-text-primary);
+  font-family: var(--tl-font-family-sans);
+  transition:
+    background-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard),
+    border-color var(--tl-motion-duration-fast) var(--tl-motion-easing-standard);
+}
+.tl-list-item[data-density="compact"] { min-height: 38px; padding: var(--tl-space-1-5) var(--tl-space-2); }
+.tl-list-item[data-active="true"] { background: var(--tl-color-accent-soft); border-color: color-mix(in srgb, var(--tl-color-accent-default) 22%, transparent); }
+.tl-list-item[data-selected="true"]:not([data-active="true"]) { background: var(--tl-color-surface-sunken); }
+.tl-list-item[data-disabled="true"] { opacity: var(--tl-opacity-disabled); }
+.tl-list-item__leading { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.tl-list-item__main { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; color: inherit; text-align: left; }
+.tl-list-item__main--button { padding: var(--tl-space-1); margin: calc(var(--tl-space-1) * -1); border: 0; border-radius: var(--tl-radius-md); background: transparent; cursor: pointer; }
+.tl-list-item__main--button:hover:not(:disabled) { background: var(--tl-color-surface-hover); }
+.tl-list-item__main--button:disabled { cursor: not-allowed; }
+.tl-list-item__title { overflow: hidden; color: inherit; font-size: var(--tl-font-size-sm); font-weight: var(--tl-font-weight-semibold); line-height: var(--tl-font-leading-snug); text-overflow: ellipsis; white-space: nowrap; }
+.tl-list-item[data-active="true"] .tl-list-item__title { color: var(--tl-color-accent-subtle-text); }
+.tl-list-item__description { overflow: hidden; color: var(--tl-color-text-secondary); font-size: var(--tl-font-size-xs); line-height: var(--tl-font-leading-snug); text-overflow: ellipsis; white-space: nowrap; }
+.tl-list-item__meta { flex: 0 0 auto; color: var(--tl-color-text-tertiary); font-size: var(--tl-font-size-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tl-list-item__trailing { display: inline-flex; align-items: center; gap: var(--tl-space-1); flex: 0 0 auto; }

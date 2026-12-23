@@ -1,0 +1,29 @@
+.tl-tooltip__anchor { display: inline-flex; max-width: 100%; vertical-align: middle; }
+.tl-tooltip {
+  --tl-glass-tint: color-mix(in srgb, var(--tl-color-neutral-950) 90%, transparent);
+  --tl-glass-solid-tint: var(--tl-color-neutral-950);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-white) 20%, transparent);
+  --tl-glass-highlight: color-mix(in srgb, var(--tl-color-white) 22%, transparent);
+  --tl-glass-stroke: color-mix(in srgb, var(--tl-color-black) 30%, transparent);
+  --tl-glass-shadow: var(--tl-shadow-glass);
+  --tl-glass-blur: var(--tl-blur-glass-sm);
+  z-index: var(--tl-z-tooltip);
+  max-width: min(280px, calc(100vw - 16px));
+  padding: var(--tl-component-tooltip-padding-y) var(--tl-component-tooltip-padding-x);
+  border-radius: var(--tl-component-tooltip-radius);
+  color: var(--tl-color-neutral-25);
+  font-family: var(--tl-font-family-sans);
+  font-size: var(--tl-font-size-xs);
+  font-weight: var(--tl-font-weight-medium);
+  line-height: var(--tl-font-leading-snug);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  animation: tl-tooltip-in var(--tl-motion-duration-fast) var(--tl-motion-easing-decelerate);
+}
+@keyframes tl-tooltip-in {
+  from { opacity: 0; transform: translateY(3px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@media (forced-colors: active) {
+  .tl-tooltip { background: Canvas !important; color: CanvasText !important; border-color: ButtonText !important; }
+}

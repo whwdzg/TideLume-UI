@@ -1,0 +1,34 @@
+.tl-glass-surface {
+  color: var(--tl-color-text-primary);
+}
+.tl-glass-surface[data-tone="neutral"] {
+  --tl-glass-tint: var(--tl-color-glass-fill);
+  --tl-glass-solid-tint: var(--tl-color-glass-fallback);
+}
+.tl-glass-surface[data-tone="accent"] {
+  --tl-glass-tint: color-mix(in srgb, var(--tl-color-accent-soft) 60%, var(--tl-color-glass-strong));
+  --tl-glass-solid-tint: var(--tl-color-accent-soft);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-accent-default) 26%, var(--tl-color-glass-border));
+}
+.tl-glass-surface[data-tone="lume"] {
+  --tl-glass-tint: color-mix(in srgb, var(--tl-color-accent-lume) 20%, var(--tl-color-glass-strong));
+  --tl-glass-solid-tint: color-mix(in srgb, var(--tl-color-accent-lume) 38%, var(--tl-color-surface-default));
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-accent-lume) 50%, var(--tl-color-glass-border));
+}
+.tl-glass-surface[data-tone="danger"] {
+  --tl-glass-tint: color-mix(in srgb, var(--tl-color-status-danger-soft) 68%, var(--tl-color-glass-strong));
+  --tl-glass-solid-tint: var(--tl-color-status-danger-soft);
+  --tl-glass-border: color-mix(in srgb, var(--tl-color-status-danger) 30%, var(--tl-color-glass-border));
+}
+.tl-glass-surface[data-elevation="sm"] { --tl-glass-shadow: var(--tl-shadow-control); }
+.tl-glass-surface[data-elevation="md"] { --tl-glass-shadow: var(--tl-shadow-glass); }
+.tl-glass-surface[data-elevation="lg"] { --tl-glass-shadow: var(--tl-shadow-overlay); }
+.tl-glass-surface[data-radius="md"] { border-radius: var(--tl-radius-md); }
+.tl-glass-surface[data-radius="lg"] { border-radius: var(--tl-radius-lg); }
+.tl-glass-surface[data-radius="xl"] { border-radius: var(--tl-radius-xl); }
+.tl-glass-surface[data-radius="2xl"] { border-radius: var(--tl-radius-2xl); }
+.tl-glass-surface[data-radius="3xl"] { border-radius: var(--tl-radius-3xl); }
+.tl-glass-surface[data-radius="full"] { border-radius: var(--tl-radius-full); }
+.tl-glass-surface[data-blur="sm"] { --tl-glass-blur: var(--tl-blur-glass-sm); }
+.tl-glass-surface[data-blur="md"] { --tl-glass-blur: var(--tl-blur-glass-md); }
+.tl-glass-surface[data-blur="lg"] { --tl-glass-blur: var(--tl-blur-glass-lg); }
